@@ -4,8 +4,7 @@ Download video YouTube, TikTok,Instagram, playlist, dan MP3
 langsung dari Termux pakai yt-dlp.
 
 by HenAz
-
-Canonical_name=GitHub : henwirawan
+GitHub : henwirawan
 
 ## Fitur
 
@@ -13,7 +12,7 @@ Canonical_name=GitHub : henwirawan
 - Download banyak link sekaligus
 - Download playlist YouTube
 - Download TikTok tanpa watermark
-- Download 【entity-Instagram¦canonical_name=Instagram】 Reels / Post
+- Download Reels / Post
 - Download MP3 / lagu saja
 - Cek format video (list-formats)
 - Update yt-dlp & script
