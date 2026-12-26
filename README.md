@@ -1,10 +1,10 @@
 # ▶ Download Video Termux
 
-Download video YouTube, TikTok, 【entity-Instagram¦canonical_name=Instagram】, playlist, dan MP3
+Download video YouTube, TikTok,Instagram, playlist, dan MP3
 langsung dari Termux pakai yt-dlp.
 
 by HenAz
-【entity-GitHub¦canonical_name=GitHub】: henwirawan
+canonical_name=GitHub : henwirawan
 
 ## Fitur
 
