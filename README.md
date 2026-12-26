@@ -5,7 +5,7 @@ langsung dari Termux pakai yt-dlp.
 
 by HenAz
 
-Banonical_name=GitHub : henwirawan
+Canonical_name=GitHub : henwirawan
 
 ## Fitur
 
