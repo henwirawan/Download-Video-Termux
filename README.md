@@ -75,3 +75,12 @@ yt-dlp --version
 • Gunakan buat keperluan pribadi, hormati hak cipta pemilik video  
 ## Lisensi
 Bebas dipakai buat belajar dan keperluan pribadi.
+
+## ☕ Donasi
+
+Script ini gratis. Kalau bermanfaat dan mau traktir kopi,
+boleh donasi seikhlasnya lewat Saweria:
+
+**[Donasi via Saweria](https://saweria.co/HenAz)**
+
+Terima kasih sudah pakai script ini.
