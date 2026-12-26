@@ -66,8 +66,12 @@ pip install -U yt-dlp
 yt-dlp --version
 ```
 ## Catatan 
-• Pastikan internet stabil pas download • Video private / berbayar tidak bisa didownload 
+• Pastikan internet stabil pas download
+
+• Video private / berbayar tidak bisa didownload 
+
 • Instagram kadang butuh login / cookies 
+
 • Gunakan buat keperluan pribadi, hormati hak cipta pemilik video  
 ## Lisensi
 Bebas dipakai buat belajar dan keperluan pribadi.
